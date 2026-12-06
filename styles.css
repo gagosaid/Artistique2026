@@ -10,3 +10,12 @@
 .whatsapp-float:hover{transform:translateY(-3px);background:#d9785b}
 .whatsapp-float-icon{font-size:16px;line-height:1}
 @media(max-width:650px){.whatsapp-float{right:14px;bottom:16px;padding:12px 14px}.whatsapp-float-label{display:inline}}
+
+
+/* Social profile links */
+.social-section{background:#eee8de}
+.social-links{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.social-link{display:inline-flex;align-items:center;gap:12px;padding:15px 20px;border:1px solid #c9c1b5;
+  color:var(--ink);font-size:11px;letter-spacing:.1em;text-transform:uppercase;transition:background .2s,color .2s,border-color .2s}
+.social-link:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.social-note{margin-top:18px;color:var(--muted);font-size:11px;line-height:1.7}
