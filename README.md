@@ -31,3 +31,5 @@ The catalogue is the `artworks` array near the top of `script.js`. Each entry co
 - Product photos are loaded from Etsy's public image CDN. If Etsy changes an image URL, replace it in `script.js` with the current listing image URL.
 - Orders, checkout, shipping and returns remain on Etsy. This site does not collect payments or customer information.
 - Social profile links and a contact email were not added because verified URLs/addresses were not provided.
+
+- WhatsApp contact button opens `https://wa.me/212670305573`.
