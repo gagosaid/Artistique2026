@@ -246,3 +246,113 @@ body{
   .section-heading::after{width:54px;height:54px;flex-basis:54px;background-size:110px 110px;margin:12px 0 0 auto}
   .artist-copy{border-left:0;border-top:4px solid #176b68}
 }
+
+
+/* FINAL ART-DIRECTION: warm gallery canvas + restrained Moroccan zellij */
+:root{
+  --paper:#f3efe6;
+  --ink:#183c3c;
+  --muted:#72766f;
+  --line:#d8d1c3;
+  --orange:#b58a4b;
+  --green:#176b68;
+  --zellij-blue:#155d70;
+  --zellij-teal:#16847d;
+  --zellij-gold:#c59a55;
+}
+html,body{background:#f3efe6!important}
+body{background-image:none!important;color:#203332}
+.announcement{
+  background:#174f59!important;
+  background-image:none!important;
+  border-bottom:2px solid #c59a55;
+}
+.site-header{
+  background:#174f59!important;
+  color:#f8f4eb;
+  border-bottom:2px solid #c59a55;
+}
+.site-header .brand,.site-header .main-nav,.site-header .header-actions,
+.site-header .main-nav a,.site-header .lang-switch,.site-header .header-cta{color:#f8f4eb}
+.site-header .brand-mark{border-color:#d8b36e;color:#e0bd79}
+.site-header .header-cta{border-color:#d8b36e}
+.site-header .main-nav a:hover{color:#e0bd79}
+.hero,.experience,.collection,.artist-section,.social-section{
+  background-image:none!important;
+}
+.hero{background:#f3efe6!important;position:relative}
+.collection{background:#f7f4ed!important}
+.artist-section{background:#e8eee7!important}
+.experience{background:#f3efe6!important}
+.social-section{background:#e9eee7!important}
+.ticker{
+  background:#e5e9e1!important;
+  background-image:none!important;
+  border-top:1px solid #c9d4ca;
+  border-bottom:1px solid #c9d4ca;
+}
+.ticker i{color:#176b68}
+.closing-cta{
+  background:#174f59!important;
+  background-image:none!important;
+  border-top:3px solid #c59a55;
+  border-bottom:3px solid #c59a55;
+}
+h1 em,h2 em,.brand-light{color:#176b68}
+.eyebrow{color:#155d70}
+.eyebrow-line{background:#c59a55}
+.button-dark{background:#174f59}
+.button-dark:hover{background:#16847d}
+.art-stamp{background:#155d70}
+.filter.active{background:#176b68;color:#fff;border-color:#176b68}
+.art-price,.art-buy span,.step-icon{color:#176b68}
+.collection-toolbar,.collection-bottom{border-color:#d4d8ce}
+.art-card{background:#fffdf8;border-color:#e2ddd2}
+.hero-art-frame{box-shadow:12px 12px 0 #dce7df,20px 20px 0 #e7dbc5}
+
+/* Zellij appears only as small framed ornaments, not as a wallpaper */
+.hero::before{
+  content:"";
+  position:absolute;
+  top:18px;left:18px;
+  width:116px;height:116px;
+  background:url("zellij-background.svg") center/cover no-repeat;
+  border:5px solid #f3efe6;
+  outline:1px solid #c59a55;
+  border-radius:3px;
+  opacity:.95;
+  pointer-events:none;
+}
+.section-heading{position:relative}
+.section-heading::after{
+  content:"";
+  position:absolute;
+  right:0;top:0;
+  width:58px;height:58px;
+  background:url("zellij-background.svg") center/cover no-repeat;
+  border:3px solid #f7f4ed;
+  outline:1px solid #c59a55;
+  border-radius:2px;
+  opacity:.92;
+  pointer-events:none;
+}
+.collection-bottom{position:relative}
+.collection-bottom::before{
+  content:"";
+  display:block;
+  width:64px;height:12px;
+  position:absolute;
+  top:-7px;left:calc(50% - 32px);
+  background:#176b68;
+  clip-path:polygon(0 50%,12% 0,24% 50%,36% 0,50% 50%,64% 0,76% 50%,88% 0,100% 50%,88% 100%,76% 50%,64% 100%,50% 50%,36% 100%,24% 50%,12% 100%);
+}
+.artist-copy{border-left:3px solid #176b68}
+.footer-top{border-top:3px solid #c59a55}
+.email-float{background:#174f59}
+.email-float:hover{background:#16847d}
+@media(max-width:700px){
+  .hero{padding-top:94px}
+  .hero::before{width:70px;height:70px;top:10px;left:12px}
+  .section-heading::after{width:40px;height:40px;right:0;top:0}
+  .artist-copy{border-left:0;border-top:3px solid #176b68}
+}
