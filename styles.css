@@ -356,3 +356,50 @@ h1 em,h2 em,.brand-light{color:#176b68}
   .section-heading::after{width:40px;height:40px;right:0;top:0}
   .artist-copy{border-left:0;border-top:3px solid #176b68}
 }
+
+
+/* ACTUAL USER-SUPPLIED ZELLIJ FRIEZE — selective corner ornament only */
+body,html{background:#f2eee5!important;background-image:none!important}
+.hero,.experience,.collection,.artist-section,.social-section{
+  background-image:none!important;
+}
+.hero{background:#f2eee5!important;position:relative;overflow:hidden}
+.collection{background:#f7f3ea!important;position:relative;overflow:hidden}
+.artist-section{background:#e7ede6!important}
+.experience{background:#f2eee5!important}
+.social-section{background:#e9eee7!important}
+.site-header{background:#124b4c!important;border-bottom:3px solid #c59a55}
+.announcement{background:#124b4c!important;border-bottom:1px solid #c59a55}
+.ticker{background:#e4eae3!important;border-color:#cbd6cc}
+.closing-cta{background:#124b4c!important;border-color:#c59a55}
+
+/* Clear earlier generic/vector ornaments and replace with the supplied photo asset */
+.hero-art-wrap::before,.section-heading::after{content:none!important;display:none!important}
+.hero::before{
+  content:"";
+  position:absolute;z-index:1;
+  top:0;left:0;
+  width:min(420px,42vw);
+  aspect-ratio:2/1;
+  background:url("zellij-frieze.webp") left top/contain no-repeat;
+  pointer-events:none;
+}
+.collection::before,.collection::after{
+  content:"";
+  position:absolute;z-index:1;top:0;
+  width:min(260px,28vw);
+  aspect-ratio:2/1;
+  background:url("zellij-frieze.webp") left top/contain no-repeat;
+  pointer-events:none;
+}
+.collection::before{left:0}
+.collection::after{right:0;transform:scaleX(-1)}
+.hero>*{position:relative;z-index:2}
+.collection>*{position:relative;z-index:2}
+.hero-art-frame{box-shadow:10px 10px 0 #dce7df,16px 16px 0 #e8dcc7}
+@media(max-width:700px){
+ .hero{padding-top:105px}
+ .hero::before{width:min(270px,72vw);top:0;left:0}
+ .collection{padding-top:78px}
+ .collection::before,.collection::after{width:min(170px,45vw)}
+}
