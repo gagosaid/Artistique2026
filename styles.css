@@ -19,3 +19,44 @@
   color:var(--ink);font-size:11px;letter-spacing:.1em;text-transform:uppercase;transition:background .2s,color .2s,border-color .2s}
 .social-link:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
 .social-note{margin-top:18px;color:var(--muted);font-size:11px;line-height:1.7}
+
+/* GAGO ATELIER — refined gallery design */
+:root{--paper:#f3efe7;--ink:#252722;--muted:#77766d;--line:#ded8cd;--orange:#b96f52;--green:#53675b}
+.collection{background:#f7f4ed;padding-top:112px;padding-bottom:118px}
+.collection .section-heading{max-width:1180px;margin:0 auto 12px}
+.collection .section-heading h2{color:var(--ink)}
+.collection .section-intro{font-size:13px;max-width:330px}
+.collection-toolbar{max-width:1180px;margin:54px auto 30px;padding:0 0 18px;border-bottom:1px solid #d8d1c5}
+.collection-toolbar>span{font-weight:700;letter-spacing:.18em;color:#77766d}
+.filters{gap:9px}
+.filter{border:1px solid transparent;border-radius:30px;padding:10px 17px;font-size:10px;letter-spacing:.06em;transition:all .2s}
+.filter:hover{border-color:#b9b2a6;color:var(--ink)}
+.filter.active{background:#53675b;color:#fff;border-color:#53675b}
+.art-grid{max-width:1180px;margin:0 auto;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 22px;align-items:stretch}
+.art-card{background:#fffdfa;border:1px solid #e7e1d7;box-shadow:0 5px 18px rgba(47,43,35,.045);transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;min-width:0}
+.art-card:hover{transform:translateY(-5px);box-shadow:0 15px 32px rgba(47,43,35,.11)}
+.art-image{height:auto;aspect-ratio:4/4.7;background:#e9e3d9;position:relative;display:flex;align-items:center;justify-content:center;padding:12px;overflow:hidden}
+.art-image img{width:100%;height:100%;object-fit:contain;transition:transform .5s}
+.art-card:hover .art-image img{transform:scale(1.025)}
+.art-number{top:20px;left:20px;background:rgba(250,248,242,.94);color:#393b34;padding:7px 9px;font-size:8px;letter-spacing:.14em}
+.art-category{position:absolute;right:18px;bottom:18px;background:rgba(37,39,34,.88);color:#fff;padding:8px 11px;font-size:8px;letter-spacing:.1em;text-transform:uppercase}
+.art-card-content{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
+.art-meta{gap:10px;align-items:flex-start;margin:0}
+.art-meta h3{font-size:17px;line-height:1.35;font-weight:500;max-width:none}
+.art-price{font-size:11px;font-weight:600;color:#53675b;padding-top:3px}
+.art-sub{margin:9px 0 18px;font-size:9px;letter-spacing:.12em;color:#89867d;text-transform:uppercase}
+.art-buy{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding:11px 0 2px;border-bottom:1px solid #b96f52;color:#353830;font-size:9px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+.art-buy span{font-size:14px;color:#b96f52;transition:transform .2s}
+.art-buy:hover span{transform:translate(3px,-3px)}
+.collection-bottom{max-width:1180px;margin:50px auto 0;padding-top:22px}
+.social-section{background:#e9e4da}
+.closing-cta{background:#465b50}
+@media(max-width:1000px){.art-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 18px}}
+@media(max-width:700px){
+.collection{padding-top:72px;padding-bottom:78px}.collection-toolbar{margin-top:34px}.filters{gap:7px}
+.filter{padding:9px 12px;font-size:9px}.art-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+.art-image{aspect-ratio:4/5}.art-card-content{padding:13px 12px 15px}.art-meta{display:block}
+.art-meta h3{font-size:14px;line-height:1.35}.art-price{display:block;margin-top:7px;font-size:10px}
+.art-sub{font-size:8px;margin:8px 0 14px}.art-category{right:10px;bottom:10px;padding:7px 8px;font-size:7px}
+.art-number{top:10px;left:10px}.art-buy{font-size:8px}}
+@media(max-width:380px){.art-grid{grid-template-columns:1fr}.art-image{aspect-ratio:4/4.3}}
