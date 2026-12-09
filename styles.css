@@ -60,3 +60,65 @@
 .art-sub{font-size:8px;margin:8px 0 14px}.art-category{right:10px;bottom:10px;padding:7px 8px;font-size:7px}
 .art-number{top:10px;left:10px}.art-buy{font-size:8px}}
 @media(max-width:380px){.art-grid{grid-template-columns:1fr}.art-image{aspect-ratio:4/4.3}}
+
+
+/* GAGO ATELIER — Moroccan zellij colour identity */
+:root{
+  --paper:#f5f1e8;
+  --ink:#202b2a;
+  --muted:#72766f;
+  --line:#d9d2c3;
+  --orange:#b85e43;
+  --green:#176b68;
+  --zellij-blue:#176b8a;
+  --zellij-teal:#16847d;
+  --zellij-ivory:#f5f1e8;
+  --zellij-gold:#c59a55;
+}
+/* Fine geometric zellij ribbon: decorative, lightweight CSS only */
+.announcement{
+  background-color:#173f49;
+  background-image:
+    repeating-conic-gradient(from 45deg at 50% 50%, transparent 0 25%, rgba(226,196,133,.20) 0 26%, transparent 0 50%);
+  background-size:26px 26px;
+  border-bottom:3px solid var(--zellij-gold);
+}
+.site-header{border-bottom:3px solid transparent;border-image:linear-gradient(90deg,#176b8a 0 25%,#16847d 25% 50%,#c59a55 50% 75%,#b85e43 75%) 1}
+.brand-mark{border-color:var(--zellij-teal);color:var(--zellij-blue)}
+.brand-light,h1 em,h2 em{color:var(--zellij-teal)}
+.main-nav a:hover,.text-link:hover{color:var(--zellij-blue)}
+.eyebrow{color:var(--zellij-blue)}
+.eyebrow-line{background:var(--zellij-gold)}
+.button-dark{background:#174f59}
+.button-dark:hover{background:var(--zellij-teal)}
+.hero-art-frame{box-shadow:14px 14px 0 #d9e5df,22px 22px 0 #e7d8bd}
+.art-stamp{background:var(--zellij-blue)}
+.hero-note .note-dot{background:var(--zellij-teal)}
+.ticker{
+  background-color:#e7e5d8;
+  background-image:repeating-conic-gradient(from 45deg at 50% 50%,rgba(23,107,138,.10) 0 25%,transparent 0 50%);
+  background-size:22px 22px;
+  border-top:1px solid #d3c7ae;border-bottom:1px solid #d3c7ae
+}
+.ticker i{color:var(--zellij-teal)}
+.filter.active{background:#176b68;border-color:#176b68}
+.art-price{color:#176b68}
+.art-buy{border-color:#b85e43}
+.art-buy span{color:#176b68}
+.artist-section{background:#e5ece5}
+.step{color:var(--zellij-blue)}
+.step-icon{color:var(--zellij-teal)}
+.closing-cta{
+  background-color:#174f59;
+  background-image:repeating-conic-gradient(from 45deg at 50% 50%,rgba(245,241,232,.055) 0 25%,transparent 0 50%);
+  background-size:34px 34px;
+}
+.closing-cta h2 em{color:#e4bd79}
+.button-light:hover{background:#b85e43}
+.email-float{background:#174f59}
+.email-float:hover{background:#16847d}
+.social-section{background:#e8ece4}
+.social-link:hover{background:#174f59;border-color:#174f59}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
