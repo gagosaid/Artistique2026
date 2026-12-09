@@ -15,7 +15,24 @@ const translations = {
 };
 let language='en', activeFilter='all';
 const $=(s)=>document.querySelector(s);
-function renderArtworks(){const grid=$('#artGrid');const items=artworks.filter(a=>activeFilter==='all'||a.category===activeFilter);$('#workCount').textContent=`${String(items.length).padStart(2,'0')} ${language==='fr'?'ŒUVRES':'WORKS'}`;grid.innerHTML=items.map(a=>`<article class="art-card"><a class="art-image" href="${a.url}" target="_blank" rel="noopener" aria-label="${a.title} — Etsy"><img src="${a.image}" alt="${a.alt}" loading="lazy" onerror="this.style.opacity='.15'"><span class="art-number">${a.id} / 08</span></a><div class="art-meta"><h3>${language==='fr'&&a.frTitle?a.frTitle:a.title}</h3><span class="art-price">$${a.price.toFixed(2)}</span></div><p class="art-sub">${language==='fr'?a.frTag:a.tag}</p><a class="art-buy" href="${a.url}" target="_blank" rel="noopener">${translations[language].buy}</a></article>`).join('');}
+function renderArtworks(){
+  const grid=$('#artGrid');
+  const items=artworks.filter(a=>activeFilter==='all'||a.category===activeFilter);
+  $('#workCount').textContent=`${String(items.length).padStart(2,'0')} ${language==='fr'?'ŒUVRES':'WORKS'}`;
+  const categoryLabels=language==='fr'?{abstract:'Abstrait',city:'Villes & lieux',figurative:'Figuratif'}:{abstract:'Abstract',city:'City & places',figurative:'Figurative'};
+  grid.innerHTML=items.map(a=>`
+    <article class="art-card">
+      <a class="art-image" href="${a.url}" target="_blank" rel="noopener" aria-label="${a.title} — Etsy">
+        <img src="${a.image}" alt="${a.alt}" loading="lazy" onerror="this.style.opacity='.15'">
+        <span class="art-number">${a.id} / 08</span>
+        <span class="art-category">${categoryLabels[a.category]||a.category}</span>
+      </a>
+      <div class="art-card-content"><div class="art-meta">
+        <h3>${language==='fr'&&a.frTitle?a.frTitle:a.title}</h3><span class="art-price">$${a.price.toFixed(2)}</span>
+      </div><p class="art-sub">${language==='fr'?a.frTag:a.tag}</p>
+      <a class="art-buy" href="${a.url}" target="_blank" rel="noopener">${translations[language].buy} <span aria-hidden="true">↗</span></a></div>
+    </article>`).join('');
+}
 function setLanguage(next){language=next;document.documentElement.lang=next;document.querySelectorAll('[data-i18n]').forEach(el=>{const key=el.dataset.i18n;if(translations[next][key])el.innerHTML=translations[next][key]});$('#langSwitch').textContent=next==='en'?'FR':'EN';renderArtworks();renderSocialLinks();}
 $('#langSwitch').addEventListener('click',()=>setLanguage(language==='en'?'fr':'en'));
 document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{activeFilter=btn.dataset.filter;document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b===btn));renderArtworks()}));
