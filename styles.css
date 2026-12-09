@@ -158,3 +158,22 @@ body{
 @media(max-width:650px){
  body{background-attachment:scroll;background-size:auto,180px 180px}
 }
+
+
+/* Use the Moroccan zellij tile as the real repeating page backdrop */
+body{
+  background:#f5f1e8 url("zellij-background.svg") repeat;
+  background-size:360px 360px;
+  background-attachment:fixed;
+}
+.site-header{background:rgba(245,241,232,.92)}
+.hero,.experience,.collection,.artist-section,.social-section{
+  background-color:rgba(245,241,232,.72);
+  background-image:linear-gradient(rgba(245,241,232,.28),rgba(245,241,232,.28));
+}
+.art-card,.art-image,.hero-art-frame{background-color:#fffdf8}
+.ticker{background-color:rgba(231,229,216,.88)}
+.closing-cta{background-color:rgba(23,79,89,.94)}
+@media(max-width:650px){
+  body{background-attachment:scroll;background-size:260px 260px}
+}
